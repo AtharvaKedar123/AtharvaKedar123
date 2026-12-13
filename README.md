@@ -2,8 +2,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=F72585&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=F72585&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java"/>
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=7209B7&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=7209B7&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java" alt="Java Backend Developer"/>
+  </picture>
 </p>
 
 <p align="center">
