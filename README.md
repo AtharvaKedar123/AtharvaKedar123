@@ -7,7 +7,6 @@
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://atharvakedar123.github.io"><img src="https://img.shields.io/badge/Portfolio-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://github.com/AtharvaKedar123/atharvakedar123.github.io/blob/main/Atharva_Kedar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
-  <img src="https://komarev.com/ghpvc/?username=AtharvaKedar123&style=for-the-badge&color=F72585&label=Profile+Views" alt="Profile views"/>
 </p>
 
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="34" height="34" align="center"/> <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=1200&pause=99999&color=9D4EDD&vCenter=true&repeat=false&width=640&height=46&lines=About+Me" align="center" alt="About Me"/></h2>
