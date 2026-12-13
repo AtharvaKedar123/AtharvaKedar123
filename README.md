@@ -22,52 +22,48 @@
 
 
 ## ⚡ Tech Stack
-<p align="center" style="line-height: 1;">
-  <!-- Row 1 - Java & Spring -->
-  <img src="https://skillicons.dev/icons?i=java" title="Java"/>
-  <img src="https://skillicons.dev/icons?i=spring" title="Spring Boot"/>
-  <img src="https://spring.io/img/projects/spring-security.svg" height="48" title="Spring Security"/>
-  <img src="https://spring.io/img/projects/spring-data.svg" height="48" title="Spring Data JPA"/>
-  <img src="https://spring.io/img/projects/spring-cloud.svg" height="48" title="Spring Cloud"/>
-  <img src="https://skillicons.dev/icons?i=hibernate" title="Hibernate"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" height="48" title="JUnit"/>
+<p align="center">
+  <!-- Row 1 - Core Backend -->
+  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" title="Java" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" title="Spring Boot" alt="Spring Boot"/>
+  <img src="https://spring.io/img/projects/spring-security.svg" width="48" height="48" title="Spring Security" alt="Spring Security"/>
+  <img src="https://spring.io/img/projects/spring-data.svg" width="48" height="48" title="Spring Data JPA" alt="Spring Data JPA"/>
+  <img src="https://spring.io/img/projects/spring-cloud.svg" width="48" height="48" title="Spring Cloud" alt="Spring Cloud"/>
+  <img src="https://skillicons.dev/icons?i=hibernate" width="48" height="48" title="Hibernate" alt="Hibernate"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="48" height="48" title="JUnit" alt="JUnit"/>
+  <img src="https://img.icons8.com/color/48/hub.png" width="48" height="48" title="Microservices" alt="Microservices"/>
+  <img src="https://img.icons8.com/color/48/api.png" width="48" height="48" title="REST API" alt="REST API"/>
+  <img src="https://skillicons.dev/icons?i=kafka" width="48" height="48" title="Apache Kafka" alt="Apache Kafka"/>
   <br>
-  <!-- Row 2 - Architecture & Core Concepts -->
-  <img src="https://img.icons8.com/color/48/hub.png" height="48" title="Microservices"/>
-  <img src="https://img.icons8.com/color/48/api.png" height="48" title="REST API"/>
-  <img src="https://skillicons.dev/icons?i=kafka" title="Apache Kafka"/>
-  <img src="https://img.icons8.com/color/48/parallel-tasks.png" height="48" title="Multithreading"/>
-  <img src="https://img.icons8.com/fluency/48/layers.png" height="48" title="Collections"/>
-  <img src="https://skillicons.dev/icons?i=maven" title="Maven"/>
-  <img src="https://skillicons.dev/icons?i=jenkins" title="Jenkins"/>
-  <br>
-  <!-- Row 3 - Databases & DevOps -->
-  <img src="https://img.icons8.com/color/48/sql.png" height="48" title="SQL"/>
-  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL"/>
-  <img src="https://skillicons.dev/icons?i=mysql" title="MySQL"/>
-  <img src="https://skillicons.dev/icons?i=redis" title="Redis"/>
-  <img src="https://skillicons.dev/icons?i=docker" title="Docker"/>
-  <img src="https://skillicons.dev/icons?i=kubernetes" title="Kubernetes"/>
+  <!-- Row 2 - Core Backend -->
+  <img src="https://img.icons8.com/color/48/parallel-tasks.png" width="48" height="48" title="Multithreading" alt="Multithreading"/>
+  <img src="https://img.icons8.com/fluency/48/layers.png" width="48" height="48" title="Collections" alt="Collections"/>
+  <img src="https://img.icons8.com/color/48/sql.png" width="48" height="48" title="SQL" alt="SQL"/>
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" title="PostgreSQL" alt="PostgreSQL"/>
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" title="MySQL" alt="MySQL"/>
+  <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" title="Redis" alt="Redis"/>
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" title="Docker" alt="Docker"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" title="Kubernetes" alt="Kubernetes"/>
+  <img src="https://skillicons.dev/icons?i=maven" width="48" height="48" title="Maven" alt="Maven"/>
+  <img src="https://skillicons.dev/icons?i=jenkins" width="48" height="48" title="Jenkins" alt="Jenkins"/>
+  <br><br>
+  <!-- Row 3 - Other Tools -->
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" title="Python" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" title="MongoDB" alt="MongoDB"/>
+  <img src="https://skillicons.dev/icons?i=flask" width="48" height="48" title="Flask" alt="Flask"/>
+  <img src="https://skillicons.dev/icons?i=django" width="48" height="48" title="Django" alt="Django"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" title="Node.js" alt="Node.js"/>
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub"/>
   <br>
   <!-- Row 4 - Other Tools -->
-  <img src="https://skillicons.dev/icons?i=python" title="Python"/>
-  <img src="https://skillicons.dev/icons?i=mongodb" title="MongoDB"/>
-  <img src="https://skillicons.dev/icons?i=flask" title="Flask"/>
-  <img src="https://skillicons.dev/icons?i=django" title="Django"/>
-  <img src="https://skillicons.dev/icons?i=nodejs" title="Node.js"/>
-  <img src="https://skillicons.dev/icons?i=git" title="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" title="GitHub"/>
-  <img src="https://skillicons.dev/icons?i=linux" title="Linux"/>
-  <br>
-  <!-- Row 5 -->
-  <img src="https://skillicons.dev/icons?i=postman" title="Postman"/>
-  <img src="https://skillicons.dev/icons?i=aws" title="AWS"/>
-  <img src="https://skillicons.dev/icons?i=graphql" title="GraphQL"/>
-  <img src="https://img.icons8.com/color/48/power-bi.png" title="Power BI"/>
-  <img src="https://img.icons8.com/color/48/nginx.png" title="Nginx"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" width="40" title="Tableau"/>
-</p>
-
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" title="Linux" alt="Linux"/>
+  <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" title="Postman" alt="Postman"/>
+  <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" title="AWS" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" title="GraphQL" alt="GraphQL"/>
+  <img src="https://img.icons8.com/color/48/power-bi.png" width="48" height="48" title="Power BI" alt="Power BI"/>
+  <img src="https://img.icons8.com/color/48/nginx.png" width="48" height="48" title="Nginx" alt="Nginx"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" width="48" height="48" title="Tableau" alt="Tableau"/>
 </p>
 
 ## 🚀 Featured Projects
