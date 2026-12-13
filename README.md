@@ -22,7 +22,7 @@ I'm a **Java Backend Developer** with **3+ years** of experience on enterprise J
 - 💼 Currently a **Systems Engineer at Infosys**, working on production Java/Spring Boot services
 - ⚙️ I build with **Spring Boot, Spring Security, Spring Data JPA, Spring Cloud and Apache Kafka**
 - ☕ Java **8 / 17 / 21** with a strong foundation in **Core Java, OOP, Collections, Multithreading & Concurrency, SQL and DSA**
-- 🧪 I test with **JUnit 5, Mockito and Testcontainers** (92–94% line coverage on my key projects)
+- 🧪 I test with **JUnit 5, Mockito and Testcontainers**
 - 🎯 Open to **Java Backend Developer**, **Software Engineer**, **Spring Boot / Microservices Developer** and **Backend Engineer** , **Data Analytics** , **SQL Database Administrator** roles
 
 <br clear="right"/>
