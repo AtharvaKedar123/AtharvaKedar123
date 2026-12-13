@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/atharva-kedar-963439259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://atharvakedar123.github.io"><img src="https://img.shields.io/badge/Portfolio-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://raw.githubusercontent.com/AtharvaKedar123/atharvakedar123.github.io/main/Atharva_Kedar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+  <a href="https://github.com/AtharvaKedar123/atharvakedar123.github.io/blob/main/Atharva_Kedar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
   <img src="https://komarev.com/ghpvc/?username=AtharvaKedar123&style=for-the-badge&color=F72585&label=Profile+Views" alt="Profile views"/>
 </p>
 
@@ -123,6 +123,7 @@ I'm a **Java Backend Developer** with **3+ years** of experience on enterprise J
 <summary><b>📂 More projects</b></summary>
 <br>
 
+- ₿ **[Crypto Price Alert Bot](https://github.com/AtharvaKedar123/Java_Programming_Projects_OOP_Edition/tree/master/Bitcoin%20Project)**: Java 21 + Maven bot that tracks the Bitcoin price through the CoinGecko REST API and alerts users when it crosses their target
 - ⚡ **[LRU Cache in O(1)](https://github.com/AtharvaKedar123/Data_structure_And_Algorithms_With_JAVA/tree/main/LRU%20Cache%20Implementation)**: HashMap + doubly linked list with constant-time get/put
 - 📈 **[Real-Time Stock Trading Simulator](https://github.com/AtharvaKedar123/Java_Programming_Projects_OOP_Edition/tree/master/Real_Time_Stock_Trading_Simulator_OOP)**: portfolio and order management in object-oriented Java
 - 🗄️ **[Cybersecurity Incident Tracking System](https://github.com/AtharvaKedar123/SQL_Projects/tree/main/Cybersecurity%20Incident%20Tracking%20System)**: relational schema design and SQL analytics
