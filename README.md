@@ -9,7 +9,6 @@
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://atharvakedar123.github.io"><img src="https://img.shields.io/badge/Portfolio-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://raw.githubusercontent.com/AtharvaKedar123/atharvakedar123.github.io/main/Atharva_Kedar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
-  <img src="https://komarev.com/ghpvc/?username=AtharvaKedar123&style=for-the-badge&color=F72585&label=Profile+Views" alt="Profile views"/>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
