@@ -5,12 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Java%20Backend%20%7C%20Software%20Engineering-2EA44F?style=for-the-badge" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-7209B7?style=for-the-badge&logo=openjdk&logoColor=white" alt="3+ years"/>
-  <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-4361EE?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Hyderabad"/>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/atharva-k-963439259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://atharvakedar123.github.io"><img src="https://img.shields.io/badge/Portfolio-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
