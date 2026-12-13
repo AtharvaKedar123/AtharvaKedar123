@@ -17,7 +17,7 @@
 
 ## About
 
-Java Backend Developer with **3+ years** on enterprise Java/Spring applications at **Infosys** and **Hexaware**. I build microservices with **Spring Boot, Kafka, PostgreSQL and Redis**, and back them with thorough tests. Currently open to **Java Backend Developer** roles.
+Java Backend Developer with **3+ years** on enterprise Java/Spring applications. I build microservices with **Spring Boot, Kafka, PostgreSQL and Redis**, and back them with thorough tests. Currently open to **Java Backend Developer** roles.
 
 <br>
 
