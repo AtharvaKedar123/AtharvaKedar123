@@ -1,15 +1,11 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="44" height="44" align="center"/> I'm Atharva Kedar</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=F72585&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=7209B7&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java"/>
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=7209B7&vCenter=true&center=true&width=700&height=50&lines=Java+Backend+Developer+%40+Infosys;Spring+Boot+%E2%80%A2+Microservices+%E2%80%A2+Kafka;Building+scalable%2C+event-driven+systems;3%2B+years+of+enterprise+Java" alt="Java Backend Developer"/>
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Backend+Engineering;Real-Time+Systems;System+Design+Enthusiast;Data+Driven+Development&center=true&width=600&height=45" alt="Backend Engineering · Real-Time Systems · System Design Enthusiast · Data Driven Development"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Java%20Backend%20Roles-2EA44F?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Java%20Backend%20%7C%20Software%20Engineering-2EA44F?style=for-the-badge" alt="Open to work"/>
   <img src="https://img.shields.io/badge/Experience-3%2B%20Years-7209B7?style=for-the-badge&logo=openjdk&logoColor=white" alt="3+ years"/>
   <img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-4361EE?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Hyderabad"/>
 </p>
@@ -34,7 +30,7 @@ I'm a **Java Backend Developer** with **3+ years** of experience on enterprise J
 - ⚙️ I build with **Spring Boot, Spring Security, Spring Data JPA, Spring Cloud and Apache Kafka**
 - ☕ Java **8 / 17 / 21** with a strong foundation in **Core Java, OOP, Collections, Multithreading & Concurrency, SQL and DSA**
 - 🧪 I test with **JUnit 5, Mockito and Testcontainers** (92–94% line coverage on my key projects)
-- 🎯 Open to **Java Backend Developer** roles
+- 🎯 Open to **Java Backend Developer**, **Software Engineer**, **Spring Boot / Microservices Developer** and **Backend Engineer** roles
 
 <br clear="right"/>
 
@@ -251,7 +247,7 @@ Priyadarshini College of Engineering, Nagpur · **CGPA 8.75 / 10**
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Mailbox%20with%20Raised%20Flag.png" width="34" height="34" align="center"/> <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=1200&pause=99999&color=9D4EDD&vCenter=true&repeat=false&width=640&height=46&lines=Let%27s+Connect" align="center" alt="Let's Connect"/></h2>
 
 <p align="center">
-  I'm actively looking for <b>Java Backend Developer</b> roles. If you're hiring, I'd love to talk.<br><br>
+  I'm actively looking for <b>Java Backend Developer</b>, <b>Software Engineer</b>, <b>Spring Boot / Microservices Developer</b> and <b>Backend Engineer</b> roles.<br>If you're hiring, I'd love to talk.<br><br>
   <a href="https://www.linkedin.com/in/atharva-k-963439259/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"/></a>
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/atharva.dkedar%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="atharva.dkedar@gmail.com"/></a>
 </p>
