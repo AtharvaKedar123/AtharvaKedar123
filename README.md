@@ -230,13 +230,6 @@ I'm a **Java Backend Developer** with **3+ years** of experience on enterprise J
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="34" height="34" align="center"/> <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=1200&pause=99999&color=4361EE&vCenter=true&repeat=false&width=640&height=46&lines=Education" align="center" alt="Education"/></h2>
-
-**Bachelor of Engineering, Mechanical Engineering**  
-Priyadarshini College of Engineering, Nagpur · **CGPA 8.75 / 10**
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Open%20Mailbox%20with%20Raised%20Flag.png" width="34" height="34" align="center"/> <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=30&duration=1200&pause=99999&color=9D4EDD&vCenter=true&repeat=false&width=640&height=46&lines=Let%27s+Connect" align="center" alt="Let's Connect"/></h2>
 
 <p align="center">
