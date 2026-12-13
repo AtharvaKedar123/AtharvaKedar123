@@ -55,7 +55,7 @@ I'm a **Java Backend Developer** with **3+ years** of experience on enterprise J
 - Write and optimise **SQL on Oracle and PostgreSQL** (joins, subqueries, indexes) for data fixes, reporting and transaction investigation
 - Validate releases, data migrations and deployments with **pre- and post-deployment smoke tests** in an Agile delivery cycle
 
-### 🔵 Application Support Engineer · Hexaware Technologies
+### 🔵 Application Development Support · Hexaware Technologies
 <sub><b>Jun 2023 – Sep 2024</b></sub>
 
 - Supported **customer-facing Java web applications**, giving developers precise reproduction steps, logs and test evidence
