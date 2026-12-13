@@ -13,7 +13,7 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="290" alt="Coding"/>
 
-I'm a **Java Backend Developer** with **3+ years** of experience on enterprise Java/Spring applications at **Infosys** and **Hexaware**. I build **microservices and REST APIs** that stay correct under load, and I back every feature with thorough tests.
+I'm a **Java Backend Developer** with **3+ years** of experience on enterprise Java/Spring applications. I build **microservices and REST APIs** that stay correct under load, and I back every feature with thorough tests.
 
 - 💼 Currently a **Systems Engineer at Infosys**, working on production Java/Spring Boot services
 - ⚙️ I build with **Spring Boot, Spring Security, Spring Data JPA, Spring Cloud and Apache Kafka**
