@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/atharva-kedar-963439259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/atharva-k-963439259/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:atharva.dkedar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://atharvakedar123.github.io"><img src="https://img.shields.io/badge/Portfolio-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://github.com/AtharvaKedar123/atharvakedar123.github.io/blob/main/Atharva_Kedar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-2EA44F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
